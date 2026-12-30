@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>DiffCVML 2020</title>
+    <link>https://diffcvml.org/2020/</link>
+    <description>Recent content on DiffCVML 2020</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 27 Dec 2018 20:46:49 -0600</lastBuildDate>
+    
+	<atom:link href="https://diffcvml.org/2020/index.xml" rel="self" type="application/rss+xml" />
+    
+    
+    <item>
+      <title></title>
+      <link>https://diffcvml.org/2020/authorupload/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://diffcvml.org/2020/authorupload/</guid>
+      <description>Instructions for authors to upload online content Detailed instructions are here. They are summarized below.
+What to upload? For all papers, the PAPERID is the one that was used in the review process.
+ Oral presenters  PAPERID-oral.mp4 &amp;nbsp;(Video of your talk. 20 minutes for orals, 35 minutes for keynotes ) PAPERID-talk.pdf &amp;nbsp;(Pdf slides from your talk above ) PAPERID-teaser.gif &amp;nbsp;(512 x 512 teaser image with main result ) PAPERID-teaser.</description>
+    </item>
+    
+    <item>
+      <title></title>
+      <link>https://diffcvml.org/2020/authorupload_old/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://diffcvml.org/2020/authorupload_old/</guid>
+      <description>Instructions for authors to upload online content Please create the following files. For all papers, the PAPERID is the one that was used in the review process. For keynotes, you will have received a PAPERID by email. For example, a paper ID of 37 should have files renamed as 37-oral.mp4, 37-talk.pdf etc. We will create a web-page for each paper, keynote, and oral presentation. It will appear with links to your talks/posters etc.</description>
+    </item>
+    
+    <item>
+      <title></title>
+      <link>https://diffcvml.org/2020/cfp/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://diffcvml.org/2020/cfp/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title></title>
+      <link>https://diffcvml.org/2020/keynotes/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://diffcvml.org/2020/keynotes/</guid>
+      <description>
+Keynotes   Tamal Dey
+Ohio State University
+     Lek-Heng Lim
+University of Chicago
+     Elizabeth Munch
+Michigan State University
+       Guido Montufar
+University of California Los Angeles
+     Pavan Turaga
+Arizona State University
+      </description>
+    </item>
+    
+    <item>
+      <title></title>
+      <link>https://diffcvml.org/2020/organizers/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://diffcvml.org/2020/organizers/</guid>
+      <description>Organizing Committee   Shantanu H. Joshi
+University of California Los Angeles
+     Pavan Turaga
+Arizona State University
+     Baba Vemuri
+University of Florida
+       Vittorio Murino
+IIT Genoa and University of Verona, Italy
+     Anuj Srivastava
+Florida State University
+      Student Organizers Anirudh Som Arizona State University, USA Ankita Shukla Indraprastha Institute of Information Technology (IIIT), Delhi, India Cassie Micucci University of Tennesse, Knoxville, USA David Lee University of California Los Angeles, USA Past Organizers Rama Chellappa, University of Maryland, College Park, MD, USA.</description>
+    </item>
+    
+    <item>
+      <title></title>
+      <link>https://diffcvml.org/2020/pc/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://diffcvml.org/2020/pc/</guid>
+      <description>
+Program Committee   Rushil Anirudh, Lawrence Livermore National Laboratory   Martin Bauer, Florida State University   Boulbaba Benamor, CRIStAL laboratory France   Rudrasis Chakraborty, UC Berkeley / ICSI   Nicolas Charon, Johns Hopkins University   Gregory Chirikjian, Johns Hopkins University, USA   Moo Chung, University of Wisconsin at Madison   Mohamed Daoudi, IMT Lille Douai/CRIStAL   Hassen Drira, IMT Lille Douai   Venu Madhav Govindu, Indian Institute of Science   Ian Jermyn, Durham University, UK   Anand Joshi, University of Southern California   Hamid Laga, Murdoch university, Australia   Edgar Lobaton, NC State University   Yui Lui, Colorado State University, USA   Xavier Pennec, INRIA   Salem Said, IMS Bordeaux   Chafik Samir, CNRS-UCA   Andreas Savakis, Rochester Institute of Technology   Stefan Sommer, University of Copenhagen, Denmark   Daniel Tward, Johns Hopkins University   Yalin Wang, Arizona State University   Zhengwu Zhang, Rochester University   </description>
+    </item>
+    
+    <item>
+      <title></title>
+      <link>https://diffcvml.org/2020/program/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://diffcvml.org/2020/program/</guid>
+      <description>
+Workshop Program DiffCVML 2020 will be fully virtual. Attendees who have registered will have received instructions on how to participate virtually in the workshop. All timgings are in the Pacific time zone (Seattle) .
+8:45 am &amp;ndash; 9:00 am Opening Remarks and Schedule Overview 9:00 am &amp;ndash; 9:35 am  Keynote   Tamal Dey, Ohio State University Computing Homology Cycles with Certified Geometry  9:40 am &amp;ndash; 10:15 am  Keynote   Lek-Heng Lim, University of Chicago Optimization on flag manifolds 10:20 am &amp;ndash; 10:55 am  Keynote   Elizabeth Munch, Michigan State University Featurization of Persistence Diagrams using Template Functions for Machine Learning Tasks 11:00 am &amp;ndash; 12:10 pm  Oral Presentations   (20 minutes each)  Representations, Metrics and Statistics for Shape Analysis of Elastic Graphs		Xiaoyang Guo, Anuj Srivastava	  Smooth Summaries of Persistence Diagrams and Texture Classification		Austin Lawson, Yu-Min Chung , Michael Hull	  Gromov-Wasserstein Averaging in a Riemannian Framework		Samir Chowdhury, Tom Needham	    12:10 pm &amp;ndash; 1:10 pm Lunch Break 1:10 pm &amp;ndash; 1:45 pm  Keynote   Guido Montufar, University of California Los Angeles Wasserstein Information Geometry in Generative and Discriminative Learning with Image Data 1:50 pm &amp;ndash; 2:25 pm  Keynote   Pavan Turaga, Arizona State University Revisiting Invariants with Geometry and Deep-learning 2:30 pm &amp;ndash; 3:40 pm  Oral Presentations   (20 minutes each) The Weighted Euler Curve Transform for Shape and Image Analysis		Tom Needham, Sebastian Kurtek, Qitong Jiang	  A Geometric ConvNet on 3D Shape Manifold for Gait Recognition		Nadia Hosni, Boulbaba Benamor	  Infinitesimal Drift Diffeomorphometry Models for Population Shape Analysis		Brian Lee, Daniel Tward, Zhiyi Hu, Alain Trouve, Michael Miller	   3:45 pm &amp;ndash; 4:45 pm  Poster Presentations   (5 minutes each)  PI-Net: A Deep Learning Approach to Extract Topological Persistence Images		Anirudh Som, Hongjun Choi, Karthikeyan Natesan Ramamurthy, Matthew Buman, Pavan Turaga	  Hierarchical Image Classification using Entailment Cone Embeddings		Ankit Dhall, Anastasia Makarova, Octavian Ganea, Dario Pavllo, Michael Greeff, Andreas Krause	  AMC-Loss: Angular Margin Contrastive Loss for Improved Explainability in Image Classification		Hongjun Choi, Anirudh Som, Pavan Turaga	  An Interface between Grassmann manifolds and vector spaces		Lincon Sales de Souza, Naoya Sogi, Bernardo Gatto, Takumi Kobayashi, Kazuhiro Fukui	  Simplifying Transformations for a Family of Elastic Metrics on the Space of Surfaces		Zhe Su	  Metric Learning with A-based Scalar Product for Image-set Recognition		Naoya Sogi, Lincon Sales de Souza, Bernardo Gatto, Kazuhiro Fukui	  A generic unfolding algorithm for manifolds estimated by local linear approximations		Jonas Myhre, Matineh Shaker, Mustafa Devrim Kaba, Robert Jenssen, Deniz Erdogmus	  Persistent Homology-based Projection Pursuit		Oleg Kachan	  Curvature: A signature for Action Recognition in Video Sequences		He Chen, Gregory Chirikjian	  Coarse-to-Fine Hamiltonian Dynamics of Hierarchical Flows in Computational Anatomy		Michael Miller, Daniel Tward, Alain Trouve	  Deep Low-Rank Subspace Clustering		Mohsen Kheirandishfard, Fariba Zohrizadeh, Farhad Kamangar	  Deep Learning of Warping Functions for Shape Analysis		Elvis Nunez, Shantanu Joshi	   4:45 pm &amp;ndash; 5:00 pm Closing Remarks </description>
+    </item>
+    
+    <item>
+      <title></title>
+      <link>https://diffcvml.org/2020/program_old/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://diffcvml.org/2020/program_old/</guid>
+      <description>
+Workshop Program DiffCVML 2020 will be fully virtual. Attendees who have registered will have received instructions on how to participate virtually in the workshop. All timgings are in the Pacific time zone (Seattle) .
+8:50 am &amp;ndash; 9:00 am Opening Remarks and Schedule Overview 9:00 am &amp;ndash; 9:35 am  Keynote   Tamal Dey, Ohio State University Computing Homology Cycles with Certified Geometry  9:00 am &amp;ndash; 9:35 am  Keynote   Lek-Heng Lim, University of Chicago Optimization on flag manifolds 9:00 am &amp;ndash; 9:35 am  Keynote   Elizabeth Munch, Michigan State University Featurization of Persistence Diagrams using Template Functions for Machine Learning Tasks 11:00 am &amp;ndash; 12:10 pm  Oral Presentations   (20 minutes each)  Representations, Metrics and Statistics for Shape Analysis of Elastic Graphs		Xiaoyang Guo, Anuj Srivastava	  Smooth Summaries of Persistence Diagrams and Texture Classification		Austin Lawson, Yu-Min Chung , Michael Hull	  Gromov-Wasserstein Averaging in a Riemannian Framework		Samir Chowdhury, Tom Needham	    12:10 pm &amp;ndash; 1:10 pm Lunch Break 1:10 pm &amp;ndash; 1:45 pm  Keynote   Guido Montufar, University of California Los Angeles Wasserstein Information Geometry in Generative and Discriminative Learning with Image Data 1:50 pm &amp;ndash; 2:25 pm  Keynote   Pavan Turaga, Arizona State University Revisiting Invariants with Geometry and Deep-learning 2:30 pm &amp;ndash; 3:40 pm  Oral Presentations   (20 minutes each) The Weighted Euler Curve Transform for Shape and Image Analysis		Tom Needham, Sebastian Kurtek, Qitong Jiang	  A Geometric ConvNet on 3D Shape Manifold for Gait Recognition		Nadia Hosni, Boulbaba Benamor	  Infinitesimal Drift Diffeomorphometry Models for Population Shape Analysis		Brian Lee, Daniel Tward, Zhiyi Hu, Alain Trouve, Michael Miller	   3:45 pm &amp;ndash; 4:45 pm  Poster Presentations   (5 minutes each)  PI-Net: A Deep Learning Approach to Extract Topological Persistence Images		Anirudh Som, Hongjun Choi, Karthikeyan Natesan Ramamurthy, Matthew Buman, Pavan Turaga	  Hierarchical Image Classification using Entailment Cone Embeddings		Ankit Dhall, Anastasia Makarova, Octavian Ganea, Dario Pavllo, Michael Greeff, Andreas Krause	  AMC-Loss: Angular Margin Contrastive Loss for Improved Explainability in Image Classification		Hongjun Choi, Anirudh Som, Pavan Turaga	  An Interface between Grassmann manifolds and vector spaces		Lincon Sales de Souza, Naoya Sogi, Bernardo Gatto, Takumi Kobayashi, Kazuhiro Fukui	  Simplifying Transformations for a Family of Elastic Metrics on the Space of Surfaces		Zhe Su	  Metric Learning with A-based Scalar Product for Image-set Recognition		Naoya Sogi, Lincon Sales de Souza, Bernardo Gatto, Kazuhiro Fukui	  A generic unfolding algorithm for manifolds estimated by local linear approximations		Jonas Myhre, Matineh Shaker, Mustafa Devrim Kaba, Robert Jenssen, Deniz Erdogmus	  Persistent Homology-based Projection Pursuit		Oleg Kachan	  Curvature: A signature for Action Recognition in Video Sequences		He Chen, Gregory Chirikjian	  Coarse-to-Fine Hamiltonian Dynamics of Hierarchical Flows in Computational Anatomy		Michael Miller, Daniel Tward, Alain Trouve	  Deep Low-Rank Subspace Clustering		Mohsen Kheirandishfard, Fariba Zohrizadeh, Farhad Kamangar	  Deep Learning of Warping Functions for Shape Analysis		Elvis Nunez, Shantanu Joshi	   8:50 am &amp;ndash; 9:00 am Closing Remarks </description>
+    </item>
+    
+    <item>
+      <title></title>
+      <link>https://diffcvml.org/2020/submission/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://diffcvml.org/2020/submission/</guid>
+      <description>Important Dates    Paper submission: March 30, 2020      Paper decision: April 10, 2020      Camera-ready deadline: April 16, 2020     Workshop date: June 19, 2020    Submission Instructions We invite original full length contributed papers. Papers submitted to the DiffCVML 2020 workshop should have no substantial overlap with any other paper already submitted or published, or to be submitted during the DiffCVML 2020 review period.</description>
+    </item>
+    
+    <item>
+      <title></title>
+      <link>https://diffcvml.org/2020/theme/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://diffcvml.org/2020/theme/</guid>
+      <description>Workshop Theme Traditional machine learning, pattern recognition and data analysis methods often assume that input data can be represented well by elements of Euclidean space. While this assumption has worked well for many past applications, researchers have increasingly realized that most data in vision and pattern recognition is intrinsically non-Euclidean, i.e. standard Euclidean calculus does not apply. The exploitation of this geometrical information can lead to more accurate representation the inherent structure of the data, better algorithms and better performance in practical applications.</description>
+    </item>
+    
+    <item>
+      <title></title>
+      <link>https://diffcvml.org/2020/virtual/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://diffcvml.org/2020/virtual/</guid>
+      <description>Important Dates    Paper submission: March 30, 2020      Paper decision: April 10, 2020      Camera-ready deadline: April 16, 2020     Workshop date: June 19, 2020    Submission Instructions We invite original full length contributed papers. Papers submitted to the DiffCVML 2020 workshop should have no substantial overlap with any other paper already submitted or published, or to be submitted during the DiffCVML 2020 review period.</description>
+    </item>
+    
+    <item>
+      <title>About Hugo</title>
+      <link>https://diffcvml.org/2020/about/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://diffcvml.org/2020/about/</guid>
+      <description>Hugo is a static site engine written in Go.
+It makes use of a variety of open source projects including:
+  Cobra  Viper  J Walter Weatherman  Cast  Learn more and contribute on GitHub.
+Setup Some fun facts about Hugo:
+ Built in Go Loosely inspired by Jekyll Primarily developed by spf13 on the train while commuting to and from Manhattan. Coded in Vim using spf13-vim  Have questions or suggestions?</description>
+    </item>
+    
+    <item>
+      <title>About Hugo</title>
+      <link>https://diffcvml.org/2020/about/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://diffcvml.org/2020/about/</guid>
+      <description>Hugo is a static site engine written in Go.
+It makes use of a variety of open source projects including:
+  Cobra  Viper  J Walter Weatherman  Cast  Learn more and contribute on GitHub.
+Setup Some fun facts about Hugo:
+ Built in Go Loosely inspired by Jekyll Primarily developed by spf13 on the train while commuting to and from Manhattan. Coded in Vim using spf13-vim  Have questions or suggestions?</description>
+    </item>
+    
+    <item>
+      <title>About Hugo</title>
+      <link>https://diffcvml.org/2020/about/about/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://diffcvml.org/2020/about/about/</guid>
+      <description>Hugo is a static site engine written in Go.
+It makes use of a variety of open source projects including:
+  Cobra  Viper  J Walter Weatherman  Cast  Learn more and contribute on GitHub.
+Setup Some fun facts about Hugo:
+ Built in Go Loosely inspired by Jekyll Primarily developed by spf13 on the train while commuting to and from Manhattan. Coded in Vim using spf13-vim  Have questions or suggestions?</description>
+    </item>
+    
+  </channel>
+</rss>
